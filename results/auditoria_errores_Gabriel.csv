@@ -1,0 +1,5 @@
+HomePlanet,pasajeros,errores,falsos_positivos,falsos_negativos,error_%,IC95_inferior_%,IC95_superior_%
+Earth,4675,1244,696,548,26.61,25.36,27.9
+Europa,2168,152,71,81,7.01,6.01,8.16
+Mars,1787,219,83,136,12.26,10.82,13.86
+,63,18,5,13,28.57,18.9,40.7
