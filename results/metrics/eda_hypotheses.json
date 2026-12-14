@@ -1,0 +1,10 @@
+{
+  "target_positive_rate": 0.5036,
+  "cryosleep_zero_spend_pct": 100.0,
+  "cryosleep_transported_rate": 81.76,
+  "awake_transported_rate": 32.89,
+  "child_under13_zero_spend_pct": 100.0,
+  "child_under13_transported_rate": 69.98,
+  "europa_deck_ABC_purity_pct": 100.0,
+  "earth_deck_G_purity_pct": 100.0
+}

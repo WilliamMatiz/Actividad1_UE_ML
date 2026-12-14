@@ -1,0 +1,6 @@
+Cluster,n_passengers,transported_pct,cryosleep_pct,mean_age,median_total_spend,mean_luxury_ratio,mean_group_size,anomaly_pct
+0,1576,37.0,0.0,35.3,3409.0,47.5,2.13,12.2
+1,1123,73.6,61.3,10.8,0.0,1.2,4.44,6.9
+2,1779,37.5,0.0,30.4,1100.0,38.8,1.64,6.2
+3,1641,14.6,0.0,29.7,884.0,94.5,1.51,2.6
+4,2574,80.1,94.7,31.1,0.0,0.0,1.54,0.5

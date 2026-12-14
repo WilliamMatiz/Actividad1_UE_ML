@@ -1,0 +1,11 @@
+model,accuracy_mean,accuracy_std,f1_mean,roc_auc_mean,log_loss_mean
+HistGradientBoosting,0.813,0.0059,0.8149,0.9061,0.3768
+HistGradientBoosting (Tuned),0.8121,0.0077,0.8151,0.9049,0.3787
+Ensemble Soft Voting (HGB+GB+RF+LR),0.8111,0.0064,0.8163,0.9038,0.3845
+GradientBoosting,0.8081,0.0062,0.814,0.9011,0.3903
+ExtraTrees,0.8065,0.0088,0.8081,0.8972,0.398
+RandomForest (Tuned),0.8025,0.0093,0.8016,0.8984,0.391
+RandomForest,0.8011,0.0063,0.8047,0.8956,0.4034
+LogisticRegression,0.7988,0.0066,0.8063,0.8772,0.4397
+MLP (Neural Net),0.7943,0.0095,0.792,0.8848,0.4235
+KNN (k=15),0.7804,0.0069,0.7753,0.8657,0.6244

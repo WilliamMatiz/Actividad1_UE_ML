@@ -1,0 +1,10 @@
+{
+  "winner_model": "HistGradientBoosting (Tuned)",
+  "accuracy": 0.8121,
+  "precision": 0.8081,
+  "recall": 0.8223,
+  "f1": 0.8151,
+  "roc_auc": 0.9047,
+  "log_loss": 0.3787,
+  "pr_auc": 0.9157
+}

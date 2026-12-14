@@ -1,0 +1,6 @@
+model,accuracy_mean,accuracy_std,f1_mean,roc_auc_mean,log_loss_mean
+1. Baseline Crudo (LogReg),0.786,0.0096,0.7901,0.8702,0.4489
+2. + Feature Engineering (LogReg),0.7995,0.0062,0.8073,0.8754,0.4425
+3. + No Supervisado K-Means/IsoForest (LogReg),0.7988,0.0066,0.8063,0.8772,0.4397
+4. HistGradientBoosting Base (FE + No Sup.),0.809,0.009,0.8094,0.904,0.3821
+5. HistGradientBoosting (Tuned) (Final),0.8121,0.0077,0.8151,0.9049,0.3787
