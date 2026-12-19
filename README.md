@@ -41,8 +41,9 @@ spaceship-titanic-ml/
 │   ├── metrics/                       # Tablas CSV/JSON con todas las métricas y parámetros
 │   ├── auditoria_errores_Gabriel.csv  # Auditoría de errores por planeta con IC Wilson 95 %
 │   └── submission.csv                 # Archivo listo para enviar a Kaggle (4 277 predicciones)
-├── requirements.txt          # Dependencias estándar de Python
-└── README.md                 # Esta documentación
+├── Informe_Tecnico_Spaceship_Titanic.pdf  # Informe técnico en PDF (12 páginas)
+├── requirements.txt                       # Dependencias estándar de Python
+└── README.md                              # Esta documentación
 ```
 
 ## Requisitos e instalación
