@@ -4,10 +4,10 @@ Solución completa, reproducible y modular de *Machine Learning* (combinando té
 
 ## Equipo
 
-- **William Matiz Delgado** — Arquitectura de pipelines, modelado supervisado, optimización de hiperparámetros y *ensembles* (`src/preprocessing.py`, `04_modeling_optimization.ipynb`).
-- **María Daniela Blanco Araya** — Comprensión del problema, análisis exploratorio de datos (EDA), verificación de hipótesis y visualizaciones (`01_eda.ipynb`).
-- **Gorka Escalante Ibáñez** — Limpieza lógica, ingeniería de características y análisis no supervisado con PCA, K-Means e Isolation Forest (`02_preprocessing_fe.ipynb`, `03_unsupervised_analysis.ipynb`).
-- **Gabriel Sebastián Villarreal Ortega** — Evaluación *Out-of-Fold*, interpretabilidad (*Permutation Importance*), análisis de errores, `submission.csv` y edición del informe técnico (`05_evaluation_error_analysis.ipynb`).
+- **William Matiz Delgado** — Arquitectura de pipelines, modelado supervisado, optimización de hiperparámetros, *ensembles* e integración del repositorio (`src/preprocessing.py`, `04_modeling_optimization.ipynb`).
+- **María Daniela Blanco Araya** — Comprensión del problema, análisis exploratorio de datos (EDA), depuración del resumen de nulos, verificación de hipótesis e interpretación de visualizaciones (`01_eda.ipynb`).
+- **Gorka Escalante Ibañez** — Limpieza lógica con verificación de coherencia, ingeniería de características, análisis no supervisado (PCA, K-Means e Isolation Forest) y contraste de impacto predictivo (`02_preprocessing_fe.ipynb`, `03_unsupervised_analysis.ipynb`).
+- **Gabriel Sebastián Villarreal Ortega** — Evaluación *Out-of-Fold*, interpretabilidad (*Permutation Importance*), auditoría de errores por planeta con intervalos de Wilson al 95 %, `submission.csv` y edición del informe técnico (`05_evaluation_error_analysis.ipynb`, `results/auditoria_errores_Gabriel.csv`).
 
 ## Resumen de resultados
 
@@ -37,9 +37,10 @@ spaceship-titanic-ml/
 ├── src/
 │   └── preprocessing.py      # Pipelines y transformadores reutilizables (0 data leakage)
 ├── results/
-│   ├── figures/              # 12 figuras en alta resolución (fig01–fig12)
-│   ├── metrics/              # Tablas CSV/JSON con todas las métricas y parámetros
-│   └── submission.csv        # Archivo listo para enviar a Kaggle (4 277 predicciones)
+│   ├── figures/                       # 12 figuras en alta resolución (fig01–fig12)
+│   ├── metrics/                       # Tablas CSV/JSON con todas las métricas y parámetros
+│   ├── auditoria_errores_Gabriel.csv  # Auditoría de errores por planeta con IC Wilson 95 %
+│   └── submission.csv                 # Archivo listo para enviar a Kaggle (4 277 predicciones)
 ├── requirements.txt          # Dependencias estándar de Python
 └── README.md                 # Esta documentación
 ```
